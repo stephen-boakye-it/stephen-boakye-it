@@ -64,6 +64,7 @@ Completed physical Cisco networking laboratories and simulated multi-site networ
 ## Continuous Professional Development
 
 ## Connect With Me
+- [Professional Portfolio](https://stephen-boakye-it.github.io/)
 
 - [LinkedIn](https://www.linkedin.com/in/stephen-boakye-it)
 
